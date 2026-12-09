@@ -41,7 +41,7 @@ const timeline = [
     year: '2025 – 2026',
     title: 'Zivildienst',
     subtitle: 'Landesklinikum Baden',
-    text: 'Praxis unter realem Zeitdruck mit Verantwortung, Struktur und sauberer Ausführung.',
+    text: 'Praxis unter Zeitdruck mit Verantwortung und Struktur.',
   },
   {
     year: 'ab 2026',
@@ -121,7 +121,7 @@ export default function Home() {
           </h1>
 
           <p className="mt-6 max-w-2xl text-lg leading-8 text-zinc-400">
-            Informatik-HTL-Absolvent mit Fokus auf Softwareentwicklung, Machine Learning,
+            Informatik Student und HTL-Absolvent mit Fokus auf Softwareentwicklung, Machine Learning,
             Datenanalyse und strukturierte, saubere Systeme.
           </p>
 
